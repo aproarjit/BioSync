@@ -1,0 +1,6 @@
+{
+  "name": "BioSync — Personal Bio-Interaction Coach",
+  "description": "Real-time personal bio-interaction tracker with an interactive humanoid organ map, deterministic timing engine, and Hinglish/English AI coach for medications, food, beverages, and Ayurvedic supplements.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
